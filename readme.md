@@ -1,4 +1,4 @@
-# 🔒 Security Docs Q&A Bot
+#Security Docs Q&A Bot
 
 A Retrieval Augmented Generation (RAG) chatbot that answers questions about security documents (PDFs) using semantic search and LLM powered responses.
 
